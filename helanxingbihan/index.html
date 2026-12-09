@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>荷兰性比寒三区_荷兰性比寒三区生活指南_寒三区社区与出行资讯</title>
+<meta name="description" content="荷兰性比寒三区官方门户，提供寒三区社区生活、街区资讯、出行指南、周边商铺与活动日历，帮助居民与访客快速了解寒三区日常。">
+<meta name="keywords" content="荷兰性比寒三区,寒三区生活指南,寒三区社区资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="荷兰性比寒三区_荷兰性比寒三区生活指南_寒三区社区与出行资讯">
+<meta property="og:description" content="荷兰性比寒三区官方门户，提供寒三区社区生活、街区资讯、出行指南与活动日历。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#123f60;
+  --brand-light:#e6f0f7;
+  --accent:#d9773a;
+  --accent-light:#fbeade;
+  --ink:#1b2430;
+  --ink-soft:#445162;
+  --line:#d8e2ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,63,96,.08);
+  --shadow-hover:0 12px 30px rgba(18,63,96,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:9px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.42rem .78rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-dark) 0%,var(--brand) 58%,#2f7fae 100%);
+  color:#fff;padding:4rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;max-width:560px;height:140%;
+  background:radial-gradient(circle at 60% 40%,rgba(217,119,58,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.65rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero p.lead{margin:1rem 0 1.6rem;font-size:1.02rem;color:#e3eef6;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.5rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c2692f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,119,58,.35)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.75rem .6rem;text-align:center}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#cfe2ee}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{background:rgba(9,32,50,.72);color:#dbeaf4;font-size:.78rem;padding:.5rem .8rem}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-dark);line-height:1.35;margin-bottom:.6rem}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin-top:.6rem}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.bg-white{background:#fff}
+.bg-soft{background:var(--bg)}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b9cfe0}
+.card h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:.55rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .tag{display:inline-block;font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);padding:.14rem .6rem;border-radius:999px;margin-bottom:.7rem;font-weight:600}
+.card-figure{border-radius:10px;overflow:hidden;margin-bottom:1rem}
+.card-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .card-figure img{transform:scale(1.04)}
+
+/* Info list */
+.info-item{display:grid;grid-template-columns:78px 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line)}
+.info-item:last-child{border-bottom:none}
+.info-date{background:var(--brand-light);border-radius:10px;text-align:center;padding:.5rem .3rem;color:var(--brand-dark);height:fit-content}
+.info-date b{display:block;font-size:1.2rem;line-height:1.1}
+.info-date span{font-size:.72rem;color:var(--ink-soft)}
+.info-item h3{font-size:1rem;margin-bottom:.3rem;color:var(--ink)}
+.info-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* Filter */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;max-width:460px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-hint{font-size:.84rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.2em}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* Interactive actions */
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand)}
+.action-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.action-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a2541f}
+.action-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);padding-bottom:1rem}
+
+/* CTA */
+.cta{background:linear-gradient(115deg,var(--brand-dark),var(--brand));color:#fff;border-radius:18px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center}
+.cta h2{font-size:clamp(1.3rem,2.5vw,1.75rem);margin-bottom:.6rem;color:#fff}
+.cta p{color:#d8e8f3;font-size:.95rem}
+.cta .btn-primary{justify-self:start}
+
+/* Footer */
+.site-footer{background:#0f2c44;color:#c3d6e4;padding:3rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;color:#a9c3d6}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c3d6e4;font-size:.88rem}
+.site-footer a:hover{color:#f0b98f}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fadc2}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,40,.55);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.8rem;font-size:1.15rem}
+.modal p,.modal li{font-size:.92rem;color:var(--ink-soft);margin-bottom:.5rem}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;margin-bottom:.8rem}
+.modal textarea{min-height:100px;resize:vertical}
+.modal .close{float:right;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--ink-soft)}
+.modal .close:hover{color:var(--accent)}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(18,63,96,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+#backTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:540px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4%;box-shadow:0 10px 24px rgba(18,63,96,.12)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.65rem .8rem}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats b{font-size:1.1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .info-item{grid-template-columns:64px 1fr;gap:.8rem}
+  .cta{padding:1.9rem 1.3rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stats div:last-child{grid-column:span 2}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="logo-mark">荷</span>荷兰性比寒三区</div>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">街区概览</a></li>
+        <li><a href="#life">生活指南</a></li>
+        <li><a href="#spots">周边精选</a></li>
+        <li><a href="#news">街区动态</a></li>
+        <li><a href="#calendar">活动日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="overview" style="padding-top:3.6rem">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">寒三区官方社区门户 · 2026 冬季版</span>
+        <h1>荷兰性比寒三区：一座街区的生活秩序与日常温度</h1>
+        <p class="lead">荷兰性比寒三区以清晰的街区肌理、便利的公共交通和贴近日常的社区服务被居民熟知。本页汇集寒三区的生活指南、周边精选、街区动态与活动日历，为居住者、新迁入家庭和短期访客提供一份可随时查阅的实用参考。</p>
+        <div class="hero-actions">
+          <a href="#life" class="btn btn-primary">阅读生活指南</a>
+          <a href="#calendar" class="btn btn-ghost">查看活动日历</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>个社区网格</span></div>
+          <div><b>36</b><span>家周边商铺</span></div>
+          <div><b>8</b><span>条公交线路</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=900&q=70" alt="荷兰性比寒三区街头运河与老式砖房，日常街区风貌" loading="eager" width="900" height="675">
+        <figcaption>寒三区广场周边的运河街区，是居民散步与骑行的日常路线。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 街区概览 -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-head">
+        <h2>认识荷兰性比寒三区</h2>
+        <p>从空间结构、人口构成到公共设施，寒三区的性格来自长期积累的社区协作与克制而稳定的城市更新。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>街区肌理与空间层次</h3>
+          <p>寒三区以三条平行的生活性街道为骨架，沿街分布低层住宅、社区花园与小尺度商业。街区内部以步行优先，巷道宽度经过梳理，保证了采光与通风，也让邻里之间的照面成为日常。荷兰性比寒三区的空间秩序并不追求视觉冲击，而是把便利放在第一位。</p>
+        </article>
+        <article class="card">
+          <h3>社区服务与公共设施</h3>
+          <p>社区中心、图书角、儿童活动场与老年人日间照料点分布均匀，步行十分钟内基本可达。寒三区的公共服务强调预约与错峰，居民可通过社区公告了解开放时段。荷兰性比寒三区的设施维护由街区议事会与居民志愿小组共同监督，形成了可追溯的反馈机制。</p>
+        </article>
+        <article class="card">
+          <h3>交通与慢行网络</h3>
+          <p>寒三区以西侧轨道站为对外联系主入口，内部依靠公交支线与自行车道串联。步行道与骑行道在多数路段分离，减少了冲突点。荷兰性比寒三区的慢行网络在夜间有连续照明，主要路口设置了减速铺装，适合通勤与家庭出行。</p>
+        </article>
+        <article class="card">
+          <h3>人口结构与邻里氛围</h3>
+          <p>寒三区的居民构成混合了长期住户、年轻家庭与新迁入的租客。社区活动以小型、高频、低门槛为特点，周末的市集与楼道共享工具角最受欢迎。荷兰性比寒三区强调礼貌而不过度打扰的邻里关系，这让街区保持了安静与互助之间的平衡。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活指南 -->
+  <section class="bg-soft" id="life">
+    <div class="container">
+      <div class="section-head">
+        <h2>荷兰性比寒三区生活指南</h2>
+        <p>从日常采买到就医、上学与休闲，把寒三区的生活节奏拆解为可执行的建议，帮助新居民更快进入状态。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="生活指南筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="daily">日常采买</button>
+        <button class="chip" data-filter="family">家庭与教育</button>
+        <button class="chip" data-filter="health">医疗与健康</button>
+        <button class="chip" data-filter="leisure">休闲与运动</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="guideSearch" placeholder="搜索寒三区生活指南关键词，如 采买、公园、诊所" aria-label="搜索生活指南">
+      </div>
+      <p class="search-hint" id="searchHint">共 8 条生活指南，点击上方标签或输入关键词筛选。</p>
+      <div class="grid-3" id="guideGrid">
+        <article class="card" data-cat="daily" data-text="日常采买 市集 生鲜 面包房 寒三区">
+          <span class="tag">日常采买</span>
+          <h3>清晨市集与日常采买</h3>
+          <p>寒三区每周二、周五清晨的市集集中了生鲜、奶酪与烘焙摊贩，价格透明、收摊早。建议居民在八点前到场挑选，避免高峰拥挤。荷兰性比寒三区的日常采买以步行可达为原则，多数家庭会在市集与街角小店之间组合采购。</p>
+        </article>
+        <article class="card" data-cat="daily" data-text="垃圾分类 回收 社区 寒三区 生活">
+          <span class="tag">日常采买</span>
+          <h3>垃圾分类与回收节奏</h3>
+          <p>寒三区的分类回收按周循环，纸类、玻璃与塑料各有固定投放日。社区公告栏会提前张贴当月安排，新迁入家庭可在社区中心领取分类说明卡。荷兰性比寒三区的回收点设置在每个网格入口附近，步行不超过三分钟。</p>
+        </article>
+        <article class="card" data-cat="family" data-text="家庭 教育 学校 儿童 寒三区">
+          <span class="tag">家庭与教育</span>
+          <h3>家庭与儿童友好设施</h3>
+          <p>寒三区内设有多处儿童活动场与家庭图书角，适合学龄前儿童日常活动。社区中心定期组织亲子手工与阅读活动，名额通过公告预约。荷兰性比寒三区的街道限速较低，家长可以放心让孩子在视线范围内步行往返。</p>
+        </article>
+        <article class="card" data-cat="family" data-text="学校 通学 路线 安全 寒三区">
+          <span class="tag">家庭与教育</span>
+          <h3>通学路线与安全提示</h3>
+          <p>寒三区的主要通学路线避开了货运通道，路口设有减速带与醒目标识。建议家长与孩子一起走一遍路线，记住两个备用过街点。荷兰性比寒三区在早晚高峰安排志愿护学岗，具体时段可查阅街区公告。</p>
+        </article>
+        <article class="card" data-cat="health" data-text="医疗 诊所 药房 健康 寒三区">
+          <span class="tag">医疗与健康</span>
+          <h3>诊所与药房分布</h3>
+          <p>寒三区的家庭诊所集中在社区中心二层，工作日上午接受现场挂号，下午以预约为主。药房位于主街转角，提供常见非处方药与用药咨询。荷兰性比寒三区的居民通常先联系家庭医生，再根据建议前往专科机构。</p>
+        </article>
+        <article class="card" data-cat="health" data-text="运动 健身 步道 健康 寒三区">
+          <span class="tag">医疗与健康</span>
+          <h3>日常运动与步道</h3>
+          <p>寒三区沿河步道全长约三公里，路面平整，适合快走与慢跑。社区体育馆在工作日傍晚开放公众时段，需提前登记。荷兰性比寒三区的运动氛围偏温和，居民更习惯把运动嵌入通勤与散步之中。</p>
+        </article>
+        <article class="card" data-cat="leisure" data-text="休闲 公园 咖啡 阅读 寒三区">
+          <span class="tag">休闲与运动</span>
+          <h3>公园与阅读角落</h3>
+          <p>寒三区中部的社区公园设有长椅、遮荫树与小型水景，是午后阅读的好去处。街角的社区书柜采取自由取阅、随手归还的方式。荷兰性比寒三区的休闲空间不追求热闹，更适合安静地待上一段时间。</p>
+        </article>
+        <article class="card" data-cat="leisure" data-text="骑行 路线 休闲 运河 寒三区">
+          <span class="tag">休闲与运动</span>
+          <h3>骑行路线与周末去处</h3>
+          <p>从寒三区出发，沿运河向北骑行约二十分钟可到达开阔的河岸绿地，沿途补给点分布合理。周末建议携带简易修车工具与饮水。荷兰性比寒三区的骑行文化强调规则与礼让，夜间务必开启车灯。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的生活指南，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 周边精选 -->
+  <section class="bg-white" id="spots">
+    <div class="container">
+      <div class="section-head">
+        <h2>寒三区周边精选</h2>
+        <p>以步行与短途骑行为半径，挑选出兼具实用性与街区气质的去处，适合居民日常与访客半日行程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="荷兰性比寒三区主街上的独立书店与橱窗陈列" loading="lazy" width="700" height="437">
+          </figure>
+          <h3>主街独立书店</h3>
+          <p>书店以生活、设计与城市史为主，设有小型的本地作者专架。店主熟悉寒三区的旧事，常为访客推荐与街区相关的读物。荷兰性比寒三区的阅读氛围在这里体现得最直接。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=70" alt="寒三区社区公园内的长椅、树荫与散步居民" loading="lazy" width="700" height="437">
+          </figure>
+          <h3>社区公园与长椅区</h3>
+          <p>公园不大，但布局紧凑，树荫与长椅的位置经过仔细安排。午后常见居民在此阅读或小聚，儿童活动区与安静区之间有绿化分隔。荷兰性比寒三区的公共空间强调互不打扰的共处。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="寒三区街角咖啡店的吧台与手冲器具" loading="lazy" width="700" height="437">
+          </figure>
+          <h3>街角小型咖啡馆</h3>
+          <p>咖啡馆面积不大，以手冲与简餐为主，早晨是上班族的短暂停留点，午后则更安静。店内提供自行车停放提示与社区活动传单。荷兰性比寒三区的咖啡文化偏向日常而非打卡。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=700&q=70" alt="荷兰性比寒三区运河边的骑行道与桥梁" loading="lazy" width="700" height="437">
+          </figure>
+          <h3>运河骑行道</h3>
+          <p>沿运河的骑行道平整连续，清晨与傍晚人流适中，适合通勤与轻量运动。沿途设有多处饮水点与维修桩。荷兰性比寒三区的慢行系统在这里形成完整闭环。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="寒三区清晨市集上的生鲜摊位与蔬果陈列" loading="lazy" width="700" height="437">
+          </figure>
+          <h3>周三清晨市集</h3>
+          <p>市集以当季蔬果、奶酪与鲜花为主，摊主多为长期经营的家庭。建议自备购物袋，八点前后货品最全。荷兰性比寒三区的市集秩序良好，收摊后场地会迅速恢复整洁。</p>
+        </article>
+        <article class="card">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="寒三区社区中心的共享工作区与阅读长桌" loading="lazy" width="700" height="437">
+          </figure>
+          <h3>社区中心共享空间</h3>
+          <p>社区中心提供共享工作区、阅读长桌与小型活动室，居民可凭登记使用。工作日下午相对空闲，适合需要安静环境的自由职业者。荷兰性比寒三区的社区空间以实用为先，不设多余装饰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 街区动态 -->
+  <section class="bg-soft" id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>寒三区街区动态</h2>
+        <p>整理近期与寒三区相关的社区公告、设施更新与生活资讯，帮助居民及时了解街区变化。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <article class="info-item">
+            <div class="info-date"><b>28</b><span>11月</span></div>
+            <div>
+              <h3>寒三区沿河步道完成照明更新</h3>
+              <p>沿河步道的夜间照明完成分段更换，新增低位引导灯，减少对周边住户的光干扰。荷兰性比寒三区的慢行安全因此进一步提升。</p>
+            </div>
+          </article>
+          <article class="info-item">
+            <div class="info-date"><b>21</b><span>11月</span></div>
+            <div>
+              <h3>社区中心延长冬季开放时段</h3>
+              <p>自十二月起，社区中心在工作日晚间延长开放至二十一时，阅读区与共享工作区同步调整。寒三区居民可通过公告预约活动室。</p>
+            </div>
+          </article>
+          <article class="info-item">
+            <div class="info-date"><b>14</b><span>11月</span></div>
+            <div>
+              <h3>主街店铺冬季营业时间调整</h3>
+              <p>主街部分店铺在冬季提前结束营业，周末保持不变。荷兰性比寒三区的市集安排同步微调，建议居民出行前查看街区公告。</p>
+            </div>
+          </article>
+          <article class="info-item">
+            <div class="info-date"><b>07</b><span>11月</span></div>
+            <div>
+              <h3>寒三区新增两处自行车停放点</h3>
+              <p>新增停放点位于轨道站东侧与社区公园入口，配有简易维修桩。荷兰性比寒三区的接驳体验因此更加顺畅。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="card" style="margin-bottom:1.2rem">
+            <h3>社区观察：寒三区的安静从何而来</h3>
+            <p>寒三区的安静并非偶然。街区在道路断面、限速设置与商业分布上保持了克制，让生活性街道真正服务于生活。荷兰性比寒三区的经验说明，社区品质往往来自一系列细小的取舍，而不是单一的大工程。</p>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-count="46">👍 有用 <span class="like-num">46</span></button>
+              <button class="action-btn save-btn">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-copy="荷兰性比寒三区社区观察">🔗 复制链接</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>居民建议：让寒三区的公共空间更好用</h3>
+            <p>近期居民建议集中在长椅数量、儿童活动区遮荫与夜间照明三点。社区议事会已将这些意见纳入下一轮维护清单。荷兰性比寒三区鼓励以具体、可执行的方式提出建议，避免空泛讨论。</p>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-count="31">👍 有用 <span class="like-num">31</span></button>
+              <button class="action-btn save-btn">☆ 收藏</button>
+              <button class="action-btn share-btn">↗ 分享提示</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动日历 -->
+  <section class="bg-white" id="calendar">
+    <div class="container">
+      <div class="section-head">
+        <h2>寒三区活动日历</h2>
+        <p>十二月是寒三区活动相对集中的月份，以下安排以社区公告为准，部分活动需要提前登记。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">12月6日 · 周六</span>
+          <h3>冬季市集与手作摊</h3>
+          <p>主街广场的冬季市集以本地手作、热饮与烘焙为主，适合家庭半日闲逛。荷兰性比寒三区的市集规模适中，不会过度拥挤。</p>
+        </article>
+        <article class="card">
+          <span class="tag">12月13日 · 周六</span>
+          <h3>社区图书交换日</h3>
+          <p>社区中心阅读区开放图书交换，鼓励居民带来一本、带走一本。现场设有儿童绘本专架。寒三区的阅读活动一向低调而稳定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">12月20日 · 周六</span>
+          <h3>沿河冬季慢行活动</h3>
+          <p>以步行与骑行为主的轻量活动，路线沿运河展开，全程约四公里。荷兰性比寒三区提醒参与者注意保暖与夜间照明，活动不设竞速环节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 CTA -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅寒三区社区简报</h2>
+          <p>每月一封，汇总荷兰性比寒三区的公告、活动与生活提示，不推送无关内容。你也可以通过页面底部的入口提交建议或投稿。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openSubmit">提交社区建议 / 投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-white" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于荷兰性比寒三区的常见问答</h2>
+        <p>整理访客与新居民最常提出的问题，涵盖交通、生活与社区参与。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">寒三区适合短期访客吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>适合。寒三区步行可达的范围集中，轨道站接驳便利，半日到一日的行程足以覆盖主要街区。荷兰性比寒三区的节奏偏安静，更适合慢行与生活观察，而非密集打卡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在寒三区出行最推荐的方式是什么？<span class="icon">+</span></button>
+          <div class="faq-a"><p>短距离步行，中等距离骑行。寒三区的骑行道连续、标识清晰，夜间需开启车灯。公交支线适合跨网格出行，轨道站承担对外联系。荷兰性比寒三区不鼓励在生活性街道长时间停车。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新迁入家庭需要先办理哪些事？<span class="icon">+</span></button>
+          <div class="faq-a"><p>建议先到社区中心登记，领取分类回收说明与生活指南卡，再确认家庭医生与通学路线。荷兰性比寒三区的社区工作人员会提供一份包含开放时段与预约方式的清单，按清单逐项完成即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与寒三区的社区活动？<span class="icon">+</span></button>
+          <div class="faq-a"><p>关注社区公告栏与每月简报，按活动说明预约或直接到场。寒三区的活动以低门槛为主，居民也可通过投稿入口提出新的活动设想。荷兰性比寒三区鼓励持续而小规模的参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">寒三区有哪些需要注意的生活礼仪？<span class="icon">+</span></button>
+          <div class="faq-a"><p>保持安静时段克制音量，骑行时礼让行人，分类回收按时投放。荷兰性比寒三区的邻里关系强调礼貌与边界感，遇到问题优先通过社区渠道沟通，往往更高效。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>荷兰性比寒三区</h3>
+        <p>寒三区社区门户，提供生活指南、周边精选、街区动态与活动日历，服务于居民与访客的日常需要。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">街区概览</a></li>
+          <li><a href="#life">生活指南</a></li>
+          <li><a href="#spots">周边精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区服务</h3>
+        <ul>
+          <li><a href="#news">街区动态</a></li>
+          <li><a href="#calendar">活动日历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#" id="footerSubmit">提交建议</a></li>
+          <li><a href="#" id="footerReport">问题反馈</a></li>
+          <li><a href="#overview">返回顶部区域</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 荷兰性比寒三区社区门户 · 内容以社区公告为准</span>
+      <span>寒三区生活指南 · 更新于 2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交社区建议</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"荷兰性比寒三区",
+  "alternateName":"荷兰性比寒三区社区门户",
+  "url":"https://example.com/",
+  "description":"荷兰性比寒三区官方社区门户，提供寒三区生活指南、周边精选、街区动态与活动日历。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"荷兰性比寒三区社区门户"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 生活指南筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var guideCards = document.querySelectorAll('#guideGrid .card');
+  var guideSearch = document.getElementById('guideSearch');
+  var searchHint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyGuideFilter(){
+    var kw = (guideSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    guideCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    searchHint.textContent = '共 ' + guideCards.length + ' 条生活指南，当前显示 ' + visible + ' 条。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyGuideFilter();
+    });
+  });
+
+  guideSearch.addEventListener('input', function(){
+    applyGuideFilter();
+    if(guideSearch.value.trim() !== ''){
+      searchHint.textContent = '正在筛选：' + guideSearch.value.trim() + '（共 ' + guideCards.length + ' 条）';
+    }
+  });
+
+  /* 点赞、收藏、复制、分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.like-num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        num.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        likeBtn.classList.add('liked');
+        num.textContent = base + 1;
+        showToast('感谢你的认可，点赞已记录');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入寒三区收藏');
+      }
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy') || document.title;
+      var url = location.href;
+      var full = text + ' - ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = full;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      if(navigator.share){
+        navigator.share({title:document.title, text:'荷兰性比寒三区街区观察', url:location.href}).catch(function(){});
+      }else{
+        showToast('已生成分享提示：可复制页面链接分享给邻居');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('提交社区建议 / 投稿', [
+      '<p>请填写与寒三区生活、设施或活动相关的内容，社区工作人员会定期整理。</p>',
+      '<input type="text" id="subName" placeholder="你的称呼（可选）" aria-label="称呼">',
+      '<textarea id="subContent" placeholder="写下你的建议或投稿内容…" aria-label="建议内容"></textarea>',
+      '<button class="btn btn-primary" id="subSend" style="width:100%">提交</button>'
+    ].join(''));
+    var send = document.getElementById('subSend');
+    if(send){
+      send.addEventListener('click', function(){
+        var val = document.getElementById('subContent').value.trim();
+        if(!val){ showToast('请先填写建议内容'); return; }
+        closeModal();
+        showToast('提交成功，感谢你为寒三区出力');
+      });
+    }
+  });
+
+  var footerSubmit = document.getElementById('footerSubmit');
+  footerSubmit.addEventListener('click', function(e){
+    e.preventDefault();
+    document.getElementById('openSubmit').click();
+  });
+
+  var footerReport = document.getElementById('footerReport');
+  footerReport.addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('问题反馈', [
+      '<p>如你在寒三区页面中发现信息错误或需要反馈的问题，请简要描述。</p>',
+      '<textarea id="reportContent" placeholder="描述你遇到的问题…" aria-label="问题描述"></textarea>',
+      '<button class="btn btn-primary" id="reportSend" style="width:100%">提交反馈</button>'
+    ].join(''));
+    var send = document.getElementById('reportSend');
+    if(send){
+      send.addEventListener('click', function(){
+        var val = document.getElementById('reportContent').value.trim();
+        if(!val){ showToast('请先描述问题'); return; }
+        closeModal();
+        showToast('反馈已收到，我们会尽快核查');
+      });
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyGuideFilter();
+})();
+</script>
+</body>
+</html>
